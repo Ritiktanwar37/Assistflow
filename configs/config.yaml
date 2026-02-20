@@ -1,0 +1,84 @@
+experiment:
+  queue_experiment: "AssistFlow_Queue_Model"
+  priority_experiment: "AssistFlow_Priority_Model"
+
+model:
+  queue_model_name: "AssistFlowQueueModel"
+  priority_model_name: "AssistFlowPriorityModel"
+
+training:
+  test_size: 0.2
+  random_state: 42
+  embedding_model: "all-MiniLM-L6-v2"
+
+sla_rules:
+
+  Technical Support:
+    critical: 2
+    high: 6
+    medium: 12
+    low: 24
+
+  Product Support:
+    critical: 4
+    high: 8
+    medium: 24
+    low: 48
+
+  Customer Service:
+    critical: 6
+    high: 12
+    medium: 36
+    low: 72
+
+  IT Support:
+    critical: 2
+    high: 6
+    medium: 12
+    low: 24
+
+  Billing and Payments:
+    critical: 4
+    high: 8
+    medium: 24
+    low: 48
+
+  Returns and Exchanges:
+    critical: 6
+    high: 12
+    medium: 36
+    low: 72
+
+  Service Outages and Maintenance:
+    critical: 1
+    high: 3
+    medium: 8
+    low: 16
+
+  Sales and Pre-Sales:
+    critical: 8
+    high: 16
+    medium: 48
+    low: 96
+
+  Human Resources:
+    critical: 12
+    high: 24
+    medium: 72
+    low: 120
+
+  General Inquiry:
+    critical: 24
+    high: 48
+    medium: 96
+    low: 168
+
+handler_rules:
+  confidence_threshold: 0.1
+  auto_handle_priorities:
+    - low
+    - medium
+    - high
+  force_human_priorities:
+    - critical
+  escalate_on_breached: true    

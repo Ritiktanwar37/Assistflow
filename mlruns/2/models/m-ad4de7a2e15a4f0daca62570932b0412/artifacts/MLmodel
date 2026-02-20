@@ -1,0 +1,23 @@
+artifact_path: /Users/saurabh/Documents/Projects_ML/AssistFlowV3/mlruns/2/models/m-ad4de7a2e15a4f0daca62570932b0412/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-ad4de7a2e15a4f0daca62570932b0412
+model_size_bytes: 659453
+model_uuid: m-ad4de7a2e15a4f0daca62570932b0412
+prompts: null
+run_id: 5a213f1d532244848d226a0c0e074d47
+utc_time_created: '2026-02-18 14:44:57.665940'
