@@ -1,6 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from workflow.orchestrator import WorkflowOrchestrator
+from ml.workflow.orchestrator import WorkflowOrchestrator
 from database.ticket_repository import TicketRepository
 
 app = FastAPI(title="AssistFlow API")
