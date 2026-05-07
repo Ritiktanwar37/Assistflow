@@ -1,1 +1,37 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
 .env
+
+# MLflow
+mlruns/
+
+# Logs
+logs/
+
+# Database
+*.db
+
+# Vector DB
+vector_db/
+
+# Model/artifacts
+artifacts/
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
